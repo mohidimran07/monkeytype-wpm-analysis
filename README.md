@@ -1,7 +1,5 @@
 # Monkeytype WPM & Performance Analysis
 
-A statistical and time-series evaluation of longitudinal personal typing performance data using Python.
-
 ## Overview
 This project analyzes **980+ completed typing tests** to evaluate skill acquisition, track performance progression over time, and quantify the relationship between typing speed (WPM) and accuracy.
 
